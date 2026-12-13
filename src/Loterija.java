@@ -6,8 +6,8 @@ public class Loterija {
     public static boolean arSkirtingi(int skaicius) {
         String nr = String.valueOf(skaicius);
 
-        for (int i = 0; i < 6; i++) {
-            for (int j = i + 1; j < 6; j++) {
+        for (int i = 0; i < nr.length(); i++) {
+            for (int j = i + 1; j < nr.length(); j++) {
                 if (nr.charAt(i) == nr.charAt(j)) {
                     return false;
                 }
@@ -42,7 +42,7 @@ public class Loterija {
             return;
         }
         else if (!arSkirtingi(bilietas)) {
-            System.out.println("Skaitmenhis turi būti skirtingi!");
+            System.out.println("Skaitmenys turi būti skirtingi!");
             return;
         }
 
